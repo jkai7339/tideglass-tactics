@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideglass Tactics — the battlefield floods</title>
+<style>
+  html,body{margin:0;padding:0;background:#06222b;height:100%;overflow:hidden}
+  body{display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(1200px 700px at 50% 30%,#0d3d4a 0%,#06222b 55%,#03141a 100%)}
+  #wrap{position:relative;line-height:0}
+  canvas{width:min(100vw,177.78vh);height:auto;display:block;border-radius:10px;
+    box-shadow:0 24px 80px rgba(0,0,0,.65),0 0 0 1px rgba(240,201,120,.25);cursor:pointer}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
